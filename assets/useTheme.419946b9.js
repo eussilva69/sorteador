@@ -1,0 +1,1 @@
+import{r as m}from"./index.8d3c0a07.js";const t=m(localStorage.getItem("theme")||"light"),o=e=>{t.value=e,localStorage.setItem("theme",e),r()},r=()=>{let e=localStorage.getItem("theme");document.documentElement.setAttribute("class",e)},a=()=>({currentTheme:t,setTheme:o});export{a as u};

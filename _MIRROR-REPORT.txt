@@ -1,0 +1,18 @@
+VibeCloner — Relatório de Mirror
+==================================
+URL: https://sorteador.com.br/
+Capturado em: 2026-11-17T20:38:48.755Z
+
+Recursos detectados na página: 97
+Assets estáticos tentados: 80
+Baixados para o mirror: 79
+Falharam: 1
+
+FALHAS (URL — tipo — erro):
+---------------------------
+[other] HTTP 405
+    https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d
+
+Obs.: recursos que falharam mantêm a URL original no HTML (carregam
+da web quando o clone é servido com internet). Envie este arquivo
+para diagnóstico se algo estiver faltando.

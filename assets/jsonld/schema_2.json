@@ -1,0 +1,14 @@
+{
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Sorteador Online",
+      "url": "https://sorteador.com.br/",
+      "description": "Ferramenta online gratuita para fazer sorteios de números, nomes, equipes e muito mais",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      }
+    }

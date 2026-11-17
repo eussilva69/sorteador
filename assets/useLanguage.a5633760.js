@@ -1,0 +1,1 @@
+import{r as a}from"./index.8d3c0a07.js";const t=a(localStorage.getItem("language")||"pt"),o=e=>{t.value=e,localStorage.setItem("language",e),e!=="pt"?location.href="/"+e:location.href="/"},g=()=>({currentLang:t,setLanguage:o});export{g as u};

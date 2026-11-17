@@ -1,0 +1,30 @@
+import{C as tt,_ as ot,b as n,c as s,t as Z,g as c,d as j,D as lt}from"./index.8d3c0a07.js";const et=tt("customization",{state:()=>({id:null,code:null,customized:!1,customization:{body:{countdown:null,countdown_unmuted:!1,logo_image:null,text_color:null,title_color:null,subtitle_color:null,background_color:null,background_image:null},input:{text_color:null,border_color:null,background_color:null},panel:{text_color:null,background_color:null},theme:null,button:{text_color:null,background_color:null,hover_text_color:null,hover_background_color:null},header:{text_color:null,background_color:null,branding:{language_flag_code:null,show_language_flag:null,show_small_Logo:null},quick_actions:{bets:null,linked_lists:null,list_draw:null,lotteries:null,number_draw:null,raffles:null,teams_draw:null}},result:{text_color:null,border_color:null,background_color:null,list_raffle:{show_total_items:!0},hide_non_repeat_box:!1},dropdown:{text_color:null,background_color:null,hover_text_color:null,hover_background_color:null},preset_list:{hide_participants_list:!1}},styles:{},starts_at:null,expires_at:null,client_id:null}),actions:{setState(t={}){this.id=t.id||null,this.code=t.code,this.customization=t.customization,this.starts_at=t.starts_at,this.customized=!0,this.expires_at=t.expires_at,this.client_id=t.client_id}},getters:{getData(){var t,e,o,r,l,i,a,u,d,_,m,b,h,g,p,k,z,x,f,$,w,y,S,v,L,B,C,D,I,N,V,q,A,E,H,P,U,F,G,J,K,M,O,Q,R,T,W,X,Y;return{id:this.id,customized:this.customized,customization:this.customization,styles:{input:`background-color: ${((e=(t=this.customization)==null?void 0:t.input)==null?void 0:e.background_color)||""};
+                            color: ${((r=(o=this.customization)==null?void 0:o.input)==null?void 0:r.text_color)||""};
+                            border-color: ${((i=(l=this.customization)==null?void 0:l.input)==null?void 0:i.border_color)||""}`,result:`background-color: ${((u=(a=this.customization)==null?void 0:a.result)==null?void 0:u.background_color)||""};
+                            color: ${((_=(d=this.customization)==null?void 0:d.result)==null?void 0:_.text_color)||""};
+                            border-color: ${((b=(m=this.customization)==null?void 0:m.result)==null?void 0:b.border_color)||""}`,resultItem:`
+                            background-color: ${((g=(h=this.customization)==null?void 0:h.button)==null?void 0:g.background_color)||"#ffffff"};
+                            color: ${((k=(p=this.customization)==null?void 0:p.button)==null?void 0:k.text_color)||"#f97316"};
+                            border-color: ${((x=(z=this.customization)==null?void 0:z.button)==null?void 0:x.background_color)||"#f97316"};
+                            `,resultItemHidden:`
+                            background-color: ${(($=(f=this.customization)==null?void 0:f.button)==null?void 0:$.background_color)||"#f97316"};
+                            color: ${((y=(w=this.customization)==null?void 0:w.button)==null?void 0:y.background_color)||"#f97316"};
+                            border-color: ${((v=(S=this.customization)==null?void 0:S.button)==null?void 0:v.background_color)||"#f97316"};
+                            `,button:`
+                            background-color: ${(B=(L=this.customization)==null?void 0:L.button)==null?void 0:B.background_color}; 
+                            color: ${(D=(C=this.customization)==null?void 0:C.button)==null?void 0:D.text_color};
+                            `,dropdown:`
+                            background-color: ${(N=(I=this.customization)==null?void 0:I.dropdown)==null?void 0:N.background_color}; 
+                            color: ${(q=(V=this.customization)==null?void 0:V.dropdown)==null?void 0:q.text_color};
+                            `,panel:`
+                            background-color: ${(E=(A=this.customization)==null?void 0:A.panel)==null?void 0:E.background_color}; 
+                            color: ${(P=(H=this.customization)==null?void 0:H.panel)==null?void 0:P.text_color};
+                            `,header:`
+                            background-color: ${(F=(U=this.customization)==null?void 0:U.header)==null?void 0:F.background_color}; 
+                            color: ${(J=(G=this.customization)==null?void 0:G.header)==null?void 0:J.text_color};
+                            `,body:`
+                            background-color: ${(M=(K=this.customization)==null?void 0:K.body)==null?void 0:M.background_color} !important; 
+                            color: ${(Q=(O=this.customization)==null?void 0:O.body)==null?void 0:Q.text_color} !important;
+                            `,title:` 
+                            color: ${(T=(R=this.customization)==null?void 0:R.body)==null?void 0:T.title_color} !important;
+                            `},presetList:{hideParticipantsList:(Y=(X=(W=this.customization)==null?void 0:W.preset_list)==null?void 0:X.hide_participants_list)!=null?Y:!1},starts_at:this.starts_at,expires_at:this.expires_at,client_id:this.client_id}}}}),rt={data(){return{customized:this.customizationStore.getData.id}},mounted(){localStorage.getItem("customized")&&(this.customized=!0)},setup(){return{customizationStore:et()}},props:{top:String,left:String,hideLabel:String}},it={key:0},nt={key:0,class:"text-center text-black backdrop-blur rounded-b w-full text-opacity-70 text-xs font-bold font-medium text-gray-500 w-full md:w-[160px] mx-auto py-1"},st={class:"relative bg-white text-center mx-auto dark:bg-gray-800"},ct={key:1,class:"text-center text-black backdrop-blur rounded-b w-full text-opacity-70 text-xs font-bold font-medium text-gray-500 w-full md:w-[160px] mx-auto py-1"},at={href:"https://lp.sorteador.com.br/sorteador-sem-banners",target:"_blank"};function ut(t,e,o,r,l,i){return l.customized?c("",!0):(n(),s("div",it,[o.hideLabel!=="true"?(n(),s("div",nt,Z(t.$t("site.advertisement").toUpperCase()),1)):c("",!0),j("div",st,[lt(t.$slots,"default")]),o.hideLabel!=="true"?(n(),s("div",ct,[j("a",at,Z(t.$t("site.removeAds")),1)])):c("",!0)]))}const _t=ot(rt,[["render",ut]]);export{_t as S,et as u};

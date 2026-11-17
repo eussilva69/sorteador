@@ -1,0 +1,22 @@
+{
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Sorteador.com.br",
+      "url": "https://sorteador.com.br/",
+      "description": "Site de sorteios online gratuitos - números, nomes, equipes e muito mais",
+      "inLanguage": "pt-BR",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://sorteador.com.br/resultado/{search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sorteador.com.br",
+        "url": "https://sorteador.com.br/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sorteador.com.br/assets/icons/favicon-96x96.png"
+        }
+      }
+    }
